@@ -160,3 +160,5 @@ Run repository checks locally:
 bash scripts/check.sh
 ```
 Pull requests automatically run the "Repo checks" GitHub Action. -->
+
+🌿 "If the root be holy, so are the branches." — Rom 11:16
