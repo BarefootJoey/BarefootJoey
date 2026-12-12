@@ -42,7 +42,7 @@
 
 Welcome to my GitHub, where you can find the collection of my open-sourced software projects. Please don't forget to star this repo if you found the code useful, or [fork this repo](FORKING.md) if you want your own similar GitHub profile README.md with [contribution graph text rendering automation](contrib_writer/README.md).
 
-About BarefootJoey: 👣👨‍💻🛠️✌️💗📈📡🧙‍♂️📜🔭⚖️
+About BarefootJoey in just 10 words: 👣👨‍💻🛠️✌️💗📈📡🔭📜⚖️
 
 <!-- Trophy Themes: juicyfresh, nord, 
 Other descriptors: &margin-w=10&column=10 -->
