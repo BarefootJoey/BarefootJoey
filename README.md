@@ -44,6 +44,8 @@ Welcome to my GitHub, where you can find the collection of my open-sourced softw
 
 About BarefootJoey in just 10 words: 👣👨‍💻🛠️⚖️✌️💗📈📡🔭📜
 
+The LinkedIn version: Business by profession. Technology by passion. History, economics, science, religion and philosophy by curiosity. A lifelong student of how the world works, how we got here and where we're going.
+
 <!-- Trophy Themes: juicyfresh, nord, 
 Other descriptors: &margin-w=10&column=10 -->
 <!--<details><summary>Profile Trophies</summary>
@@ -163,6 +165,6 @@ bash scripts/check.sh
 ```
 Pull requests automatically run the "Repo checks" GitHub Action. -->
 
-🌿 "If the root be holy, so are the branches." — Rom 11:16 (Philosophical, and not an endorsement of any particular religion)
+🌿 "If the root be holy, so are the branches." — Rom 11:16 (Philosophical, and certainly not an endorsement of any particular religion)
 
 🐦‍🔥 My successor is [@BarefootEmmy](https://github.com/BarefootEmmy) (💤 dormant until succession)
